@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- ======================== 页面基础信息（含 meta + favicon） ======================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>提交 · 青禾公共CDN</title>
+    <meta name="description" content="提交你需要CDN加速的文件链接，共建开源资源库">
+    <meta name="keywords" content="青禾CDN,公共CDN,前端加速,字体CDN,提交资源,开源CDN">
+    <meta name="author" content="青禾公共CDN">
+    <!-- Open Graph 社交分享 -->
+    <meta property="og:title" content="提交 · 青禾公共CDN">
+    <meta property="og:description" content="提交你需要CDN加速的文件链接，共建开源资源库">
+    <meta property="og:type" content="website">
+    <!-- Favicon 图标 -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
+    <!-- 主样式表 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======================== 顶部导航栏 ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <span>青禾公共CDN</span>
+            </a>
+            <ul class="navbar-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="usage.html">使用</a></li>
+                <li><a href="submit.html">提交</a></li>
+                <li><a href="thanks.html">致谢</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+            <div class="navbar-tools">
+                <button class="theme-toggle" title="切换主题" aria-label="切换主题"></button>
+            </div>
+            <button class="navbar-toggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== 提交页面主区 ======================== -->
+    <main class="submit-page">
+        <div class="submit-inner">
+
+            <!-- 标题区 -->
+            <div class="submit-head">
+                <div class="submit-icon">
+                    <i class="fas fa-cloud-arrow-up"></i>
+                </div>
+                <h1 class="submit-title">提交资源</h1>
+                <p class="submit-subtitle">
+                    发现好用的公共文件？提交给我们，审核通过后加入资源库，惠及更多开发者
+                </p>
+            </div>
+
+            <!-- 提交步骤说明（三步） -->
+            <div class="submit-steps">
+                <div class="submit-step">
+                    <div class="step-num">1</div>
+                    <div class="step-body">
+                        <h3>准备链接</h3>
+                        <p>确认文件已有稳定 CDN 源（如 jsDelivr、unpkg 等）</p>
+                    </div>
+                </div>
+                <div class="submit-step">
+                    <div class="step-num">2</div>
+                    <div class="step-body">
+                        <h3>填写问卷</h3>
+                        <p>点击下方按钮，通过腾讯问卷提交资源信息</p>
+                    </div>
+                </div>
+                <div class="submit-step">
+                    <div class="step-num">3</div>
+                    <div class="step-body">
+                        <h3>审核上线</h3>
+                        <p>我们会在 3 个工作日内审核并加入资源库</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 主行动按钮区 -->
+            <div class="submit-cta">
+                <a href="https://wj.qq.com" target="_blank" rel="noopener" class="btn btn-accent btn-lg" id="submit-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    前往腾讯问卷提交
+                </a>
+                <p class="submit-tip">
+                    <i class="fas fa-circle-info"></i>
+                    点击按钮在新标签页打开问卷，填写资源名称、链接、简介即可
+                </p>
+            </div>
+
+            <!-- 提交须知 -->
+            <div class="submit-notice">
+                <h3><i class="fas fa-check-double"></i> 提交须知</h3>
+                <ul>
+                    <li>资源须为 <strong>开源或公共免费</strong>，支持 HTTPS 访问</li>
+                    <li>优先收录有稳定 CDN 源的文件（jsDelivr / unpkg / cdnjs 等）</li>
+                    <li>请确保链接长期有效，避免使用临时链接或需登录访问的地址</li>
+                    <li>提交即表示同意资源公开收录，我们会标注来源</li>
+                </ul>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ======================== 页脚（版权 + 备案 + 加速服务） ======================== -->
+    <footer class="footer-simple">
+        <p>© 2026 青禾公共CDN · MIT 开源协议 · 仅供学习交流使用</p>
+        <p class="footer-extra">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">蜀ICP备17017481号-7</a>
+            <span class="footer-dot">·</span>
+            本站由 <a href="https://www.tencent.com/edgeone" target="_blank" rel="noopener">腾讯 EdgeOne</a> 提供加速服务
+        </p>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" title="返回顶部">↑</button>
+
+    <!-- 引入数据配置文件和主脚本 -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

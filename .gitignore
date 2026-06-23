@@ -1,0 +1,62 @@
+# ======================== CDN 网站项目 .gitignore ========================
+# 说明：此文件配置 Git 忽略规则，被忽略的文件不会提交到仓库
+
+# ---- 操作系统生成文件 ----
+# Windows 系统缩略图缓存
+Thumbs.db
+# Windows 资源管理器配置
+ehthumbs.db
+# Windows 桌面配置
+Desktop.ini
+# macOS 文件夹属性
+.DS_Store
+# macOS 资源分支
+._*
+
+# ---- 编辑器 / IDE 文件 ----
+# VSCode 工作区配置（保留 .vscode 目录方便统一配置）
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+# JetBrains 系列IDE（WebStorm等）
+.idea/
+*.iml
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ---- 依赖与构建 ----
+# Node.js 依赖目录（本项目无后端，如有用到预留）
+node_modules/
+# npm 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- 运行时 / 缓存 ----
+# 日志文件
+*.log
+# 临时文件
+*.tmp
+*.temp
+# 缓存目录
+.cache/
+
+# ---- 大文件 / 二进制资源（按需取消注释） ----
+# 如果你的字体/图片资源很大，不希望提交到 Git，可以取消下面注释
+# assets/fonts/*.ttf
+# assets/fonts/*.woff
+# assets/fonts/*.woff2
+# assets/fonts/*.otf
+# assets/images/*.png
+# assets/images/*.jpg
+# assets/images/*.jpeg
+# assets/images/*.gif
+# assets/images/*.webp
+# assets/images/*.svg
+
+# ---- 环境与密钥 ----
+.env
+.env.local
+*.pem
+*.key

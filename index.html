@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- ======================== 页面基础信息（含 meta + favicon） ======================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>青禾公共CDN · 公共文件加速服务</title>
+    <meta name="description" content="青禾公共CDN - 免费、快速、稳定的公共CDN加速服务，字体、图片、主题等静态资源一键复制">
+    <meta name="keywords" content="青禾CDN,公共CDN,前端加速,字体CDN,图片CDN,主题CDN,开源CDN,免费CDN">
+    <meta name="author" content="青禾公共CDN">
+    <!-- Open Graph 社交分享 -->
+    <meta property="og:title" content="青禾公共CDN · 公共文件加速服务">
+    <meta property="og:description" content="青禾公共CDN - 免费、快速、稳定的公共CDN加速服务">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cdn.example.com">
+    <!-- Favicon 图标 -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
+    <!-- 主样式表 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======================== 顶部导航栏 ======================== -->
+    <!-- 三个页面共用，修改时保持一致 -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <span>青禾公共CDN</span>
+            </a>
+
+            <!-- 导航菜单：在此添加/修改菜单项 -->
+            <ul class="navbar-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="usage.html">使用</a></li>
+                <li><a href="submit.html">提交</a></li>
+                <li><a href="thanks.html">致谢</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+
+            <!-- 右侧工具：主题切换 -->
+            <div class="navbar-tools">
+                <button class="theme-toggle" title="切换主题" aria-label="切换主题"></button>
+            </div>
+
+            <!-- 移动端汉堡菜单 -->
+            <button class="navbar-toggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== Hero 主视觉区（单屏，不滚动） ======================== -->
+    <header class="hero">
+        <div class="hero-inner">
+
+            <!-- 主标题 -->
+            <h1 class="hero-title">
+                让你的网站<br>
+                <span class="accent">飞速加载</span>
+            </h1>
+
+            <!-- 副标题 -->
+            <p class="hero-subtitle">
+                聚合字体、图片、主题等前端静态资源，全球 CDN 节点加速，一键复制链接即用即取
+            </p>
+
+            <!-- 行动按钮 -->
+            <div class="hero-actions">
+                <a href="usage.html" class="btn btn-accent">
+                    <i class="fas fa-bolt"></i> 立即使用
+                </a>
+                <a href="submit.html" class="btn btn-ghost">
+                    提交资源 <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- 底部数据条（统计数据，大气质感） -->
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hs-num">50<i>+</i></span>
+                    <span class="hs-label">CDN 资源</span>
+                </div>
+                <span class="hero-stat-sep"></span>
+                <div class="hero-stat">
+                    <span class="hs-num">99.9<i>%</i></span>
+                    <span class="hs-label">可用性</span>
+                </div>
+                <span class="hero-stat-sep"></span>
+                <div class="hero-stat">
+                    <span class="hs-num">免费</span>
+                    <span class="hs-label">永久免费</span>
+                </div>
+                <span class="hero-stat-sep"></span>
+                <div class="hero-stat">
+                    <span class="hs-num">全球</span>
+                    <span class="hs-label">节点覆盖</span>
+                </div>
+                <span class="hero-stat-sep"></span>
+                <div class="hero-stat">
+                    <span class="hs-num">MIT</span>
+                    <span class="hs-label">开源协议</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 单屏页脚（版权 + 备案 + 加速服务） -->
+        <div class="hero-footer">
+            <span>© 2026 青禾公共CDN · MIT 开源协议 · 仅供学习交流使用</span>
+            <span class="footer-links">
+                <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">蜀ICP备17017481号-7</a>
+                <span class="footer-dot">·</span>
+                本站由 <a href="https://www.tencent.com/edgeone" target="_blank" rel="noopener">腾讯 EdgeOne</a> 提供加速服务
+            </span>
+        </div>
+    </header>
+
+    <!-- 返回顶部按钮（首页单屏一般用不到，保留以备一致） -->
+    <button class="back-to-top" title="返回顶部">↑</button>
+
+    <!-- 引入主脚本 -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

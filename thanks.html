@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- ======================== 页面基础信息（含 meta + favicon） ======================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>致谢 · 青禾公共CDN</title>
+    <meta name="description" content="感谢所有支持本项目的合作伙伴和贡献者">
+    <meta name="keywords" content="青禾CDN,CDN致谢,开源致谢,赞助CDN,支持开源,合作伙伴">
+    <meta name="author" content="青禾公共CDN">
+    <meta property="og:title" content="致谢 · 青禾公共CDN">
+    <meta property="og:description" content="感谢所有支持本项目的合作伙伴和贡献者">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
+    <!-- 主样式表 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======================== 顶部导航栏 ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <span>青禾公共CDN</span>
+            </a>
+            <ul class="navbar-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="usage.html">使用</a></li>
+                <li><a href="submit.html">提交</a></li>
+                <li><a href="thanks.html">致谢</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+            <div class="navbar-tools">
+                <button class="theme-toggle" title="切换主题" aria-label="切换主题"></button>
+            </div>
+            <button class="navbar-toggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== 致谢 Hero 区 ======================== -->
+    <header class="thanks-hero">
+        <div class="thanks-hero-inner">
+            <span class="thanks-eyebrow">致谢</span>
+            <h1 class="thanks-title">感谢每一位<br><span class="accent">支持者</span></h1>
+            <p class="thanks-subtitle">因为有你们，这个项目才能持续前行</p>
+        </div>
+    </header>
+
+    <!-- ======================== 项目数据 ======================== -->
+    <!-- 数据由 main.js 读取 data.js 的 THANKS_STATS 自动渲染 -->
+    <section class="thanks-stats" id="thanks-stats">
+        <!-- JS 自动渲染 -->
+    </section>
+
+    <!-- ======================== 技术栈 / 致谢对象 ======================== -->
+    <section class="thanks-section">
+        <div class="thanks-section-head">
+            <h2>技术与服务</h2>
+            <p>感谢以下开源项目和服务商让本项目成为可能</p>
+        </div>
+        <!-- 由 main.js 读取 THANKS_PEOPLE 自动渲染 -->
+        <div class="thanks-people" id="thanks-people">
+            <!-- JS 自动渲染 -->
+        </div>
+    </section>
+
+    <!-- ======================== 支持我们 ======================== -->
+    <section class="thanks-section thanks-section-alt">
+        <div class="thanks-section-head">
+            <h2>支持我们</h2>
+            <p>你可以通过以下方式让项目走得更远</p>
+        </div>
+        <!-- 由 main.js 读取 SUPPORT_WAYS 自动渲染 -->
+        <div class="support-grid" id="support-grid">
+            <!-- JS 自动渲染 -->
+        </div>
+    </section>
+
+    <!-- ======================== 页脚（版权 + 备案 + 加速服务） ======================== -->
+    <footer class="footer-simple">
+        <p>© 2026 青禾公共CDN · MIT 开源协议 · 仅供学习交流使用</p>
+        <p class="footer-extra">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">蜀ICP备17017481号-7</a>
+            <span class="footer-dot">·</span>
+            本站由 <a href="https://www.tencent.com/edgeone" target="_blank" rel="noopener">腾讯 EdgeOne</a> 提供加速服务
+        </p>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" title="返回顶部">↑</button>
+
+    <!-- 引入数据配置文件和主脚本 -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

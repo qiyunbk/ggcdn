@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- ======================== 页面基础信息（含 meta + favicon） ======================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>使用 · 青禾公共CDN</title>
+    <meta name="description" content="浏览并使用各类CDN加速资源，字体、图片、主题等一键复制">
+    <meta name="keywords" content="青禾CDN,公共CDN,字体CDN,图标CDN,BootstrapCDN,Tailwind,jQuery,前端资源">
+    <meta name="author" content="青禾公共CDN">
+    <meta property="og:title" content="使用 · 青禾公共CDN">
+    <meta property="og:description" content="浏览并使用各类CDN加速资源，一键复制">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
+    <!-- 主样式表 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======================== 顶部导航栏（与其他页面一致） ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <span>青禾公共CDN</span>
+            </a>
+            <ul class="navbar-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="usage.html">使用</a></li>
+                <li><a href="submit.html">提交</a></li>
+                <li><a href="thanks.html">致谢</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+            <div class="navbar-tools">
+                <button class="theme-toggle" title="切换主题" aria-label="切换主题"></button>
+            </div>
+            <button class="navbar-toggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== 资源内容区 ======================== -->
+    <!-- 内容由 main.js 读取 data.js 自动渲染：大类 → 小类 → 资源卡片 -->
+    <!-- 添加资源只需修改 js/data.js，无需改此文件 -->
+    <main class="usage-content" id="usage-content" style="margin-top:96px;">
+        <!-- JS 自动渲染 -->
+    </main>
+
+    <!-- ======================== 页脚（版权 + 备案 + 加速服务） ======================== -->
+    <footer class="footer-simple">
+        <p>© 2026 青禾公共CDN · MIT 开源协议 · 仅供学习交流使用</p>
+        <p class="footer-extra">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">蜀ICP备17017481号-7</a>
+            <span class="footer-dot">·</span>
+            本站由 <a href="https://www.tencent.com/edgeone" target="_blank" rel="noopener">腾讯 EdgeOne</a> 提供加速服务
+        </p>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" title="返回顶部">↑</button>
+
+    <!-- 引入数据配置文件和主脚本 -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
